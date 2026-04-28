@@ -1,8 +1,10 @@
 WITH billing AS (
-    SELECT * FROM {{ source('shopify_tax_exercise', 'raw_billing') }}
+    -- Now pointing directly to the live billing table
+    SELECT * FROM `shopify-1-april.shopify_tax_exercise.raw_billing`
 ),
 audit AS (
-    SELECT * FROM {{ source('shopify_tax_exercise', 'raw_audit') }}
+    -- Now pointing directly to the live audit table you updated
+    SELECT * FROM `shopify-1-april.shopify_tax_exercise.raw_audit`
 )
 
 SELECT 
