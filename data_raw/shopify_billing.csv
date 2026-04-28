@@ -1,0 +1,5 @@
+transaction_id,merchant_id,billing_date,currency,net_amount,tax_amount,country_code,vat_number,product_type
+TRX_101,MCH_88,2026-04-20,USD,2000.00,0.00,US,,Shopify_Plus_Sub
+TRX_102,MCH_99,2026-04-21,EUR,500.00,115.00,IE,,SaaS_App_Fee
+TRX_103,MCH_77,2026-04-21,GBP,100.00,20.00,GB,GB123456789,POS_Hardware
+TRX_104,MCH_66,2026-04-22,EUR,1000.00,0.00,DE,DE987654321,Shopify_Plus_Sub

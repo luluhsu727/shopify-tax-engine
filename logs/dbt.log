@@ -1,0 +1,318 @@
+[0m13:57:36.674078 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001929B0D5E80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000192979FB390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001929C287C50>]}
+
+
+============================== 13:57:36.687465 | f6edb1f0-9cf6-484f-b8c4-356fb3d76047 ==============================
+[0m13:57:36.687465 [info ] [MainThread]: Running with dbt=1.11.8
+[0m13:57:36.689564 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\luluh\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt init dbt_logic', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:57:36.763745 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\luluh\.dbt
+[0m13:57:36.767229 [debug] [MainThread]: Starter project path: C:\Users\luluh\AppData\Local\Programs\Python\Python313\Lib\site-packages\dbt\include\starter_project
+[0m13:57:36.863046 [info ] [MainThread]: 
+Your new dbt project "dbt_logic" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m13:57:36.864872 [info ] [MainThread]: Setting up your profile.
+[0m14:07:24.397733 [info ] [MainThread]: Profile dbt_logic written to C:\Users\luluh\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m14:07:24.497886 [debug] [MainThread]: Command `dbt init` succeeded at 14:07:24.495643 after 588.15 seconds
+[0m14:07:24.506922 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000192B9819CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000192B97DE8D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000192B9896E00>]}
+[0m14:07:24.515117 [debug] [MainThread]: Flushing usage events
+[0m14:07:25.568922 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:10:13.544462 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CA2F205E80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CA2BB7B390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CA31387C50>]}
+
+
+============================== 14:10:13.567411 | 860a1611-d69f-429d-b84c-1f43647672d4 ==============================
+[0m14:10:13.567411 [info ] [MainThread]: Running with dbt=1.11.8
+[0m14:10:13.569414 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\luluh\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m14:10:13.738088 [info ] [MainThread]: dbt version: 1.11.8
+[0m14:10:13.739898 [info ] [MainThread]: python version: 3.13.2
+[0m14:10:13.741376 [info ] [MainThread]: python path: C:\Users\luluh\AppData\Local\Programs\Python\Python313\python.exe
+[0m14:10:13.742885 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m14:10:39.706635 [info ] [MainThread]: Using profiles dir at C:\Users\luluh\.dbt
+[0m14:10:39.707584 [info ] [MainThread]: Using profiles.yml file at C:\Users\luluh\.dbt\profiles.yml
+[0m14:10:39.708183 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\luluh\OneDrive\桌面\prototype\shopify-tax-project\shopify-tax-engine\dbt_project.yml
+[0m14:10:39.709292 [info ] [MainThread]: adapter type: bigquery
+[0m14:10:39.709731 [info ] [MainThread]: adapter version: 1.11.1
+[0m14:10:39.710236 [info ] [MainThread]: Configuration:
+[0m14:10:39.710708 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m14:10:39.711228 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m14:10:39.711711 [info ] [MainThread]: Required dependencies:
+[0m14:10:39.712514 [debug] [MainThread]: Executing "git --help"
+[0m14:10:39.778540 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m14:10:39.779033 [debug] [MainThread]: STDERR: "b''"
+[0m14:10:39.779426 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m14:10:39.780191 [info ] [MainThread]: Connection:
+[0m14:10:39.780759 [info ] [MainThread]:   method: service-account
+[0m14:10:39.781360 [info ] [MainThread]:   database: shopify-1-april.shopify_tax_exercise
+[0m14:10:39.782610 [info ] [MainThread]:   execution_project: shopify-1-april.shopify_tax_exercise
+[0m14:10:39.783943 [info ] [MainThread]:   schema: dbt_hhsu
+[0m14:10:39.784634 [info ] [MainThread]:   location: US
+[0m14:10:39.785100 [info ] [MainThread]:   priority: interactive
+[0m14:10:39.785649 [info ] [MainThread]:   maximum_bytes_billed: None
+[0m14:10:39.786275 [info ] [MainThread]:   impersonate_service_account: None
+[0m14:10:39.786793 [info ] [MainThread]:   job_retry_deadline_seconds: None
+[0m14:10:39.787245 [info ] [MainThread]:   job_retries: 1
+[0m14:10:39.787726 [info ] [MainThread]:   job_creation_timeout_seconds: None
+[0m14:10:39.788166 [info ] [MainThread]:   job_execution_timeout_seconds: 300
+[0m14:10:39.788643 [info ] [MainThread]:   timeout_seconds: 300
+[0m14:10:39.789073 [info ] [MainThread]:   client_id: None
+[0m14:10:39.789451 [info ] [MainThread]:   token_uri: None
+[0m14:10:39.789898 [info ] [MainThread]:   compute_region: None
+[0m14:10:39.790318 [info ] [MainThread]:   dataproc_cluster_name: None
+[0m14:10:39.790868 [info ] [MainThread]:   gcs_bucket: None
+[0m14:10:39.791236 [info ] [MainThread]:   dataproc_batch: None
+[0m14:10:39.791824 [info ] [MainThread]: Registered adapter: bigquery=1.11.1
+[0m14:10:40.424776 [debug] [MainThread]: Acquiring new bigquery connection 'debug'
+[0m14:10:40.425197 [debug] [MainThread]: On debug: select 1 as id
+[0m14:10:40.425558 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m14:10:41.704507 [error] [MainThread]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=shopify-1-april.shopify_tax_exercise&j=bq:US:8acdef96-9cd9-4840-a371-16e668e178f2&page=queryresults
+[0m14:10:41.710291 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m14:10:41.713064 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m14:10:41.715286 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\luluh\OneDrive\桌面\prototype\shopify-tax-project\shopify-tax-engine\dbt_project.yml> not found
+
+[0m14:10:41.717717 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  Invalid project ID 'shopify-1-april.shopify_tax_exercise'. Project IDs must contain 6-63 lowercase letters, digits, or dashes. Some project IDs also include domain name separated by a colon. IDs must start with a letter and may not end with a dash.
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m14:10:41.722224 [debug] [MainThread]: Command `dbt debug` failed at 14:10:41.721588 after 28.60 seconds
+[0m14:10:41.724039 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m14:10:41.726137 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CA4EBB03E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CA4EB99B50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CA2D9E2CF0>]}
+[0m14:10:41.728351 [debug] [MainThread]: Flushing usage events
+[0m14:10:42.853924 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:12:10.910450 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027732805E80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002772F11B390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027734987C50>]}
+
+
+============================== 14:12:10.922864 | 437bdbf0-6d73-40d0-ade5-52a53593b3f7 ==============================
+[0m14:12:10.922864 [info ] [MainThread]: Running with dbt=1.11.8
+[0m14:12:10.925043 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\luluh\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m14:12:10.974161 [info ] [MainThread]: dbt version: 1.11.8
+[0m14:12:10.974994 [info ] [MainThread]: python version: 3.13.2
+[0m14:12:10.975582 [info ] [MainThread]: python path: C:\Users\luluh\AppData\Local\Programs\Python\Python313\python.exe
+[0m14:12:10.976126 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m14:12:18.836562 [info ] [MainThread]: Using profiles dir at C:\Users\luluh\.dbt
+[0m14:12:18.837419 [info ] [MainThread]: Using profiles.yml file at C:\Users\luluh\.dbt\profiles.yml
+[0m14:12:18.837851 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\luluh\OneDrive\桌面\prototype\shopify-tax-project\shopify-tax-engine\dbt_project.yml
+[0m14:12:18.838404 [info ] [MainThread]: adapter type: bigquery
+[0m14:12:18.838809 [info ] [MainThread]: adapter version: 1.11.1
+[0m14:12:18.839384 [info ] [MainThread]: Configuration:
+[0m14:12:18.839846 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m14:12:18.840316 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m14:12:18.840777 [info ] [MainThread]: Required dependencies:
+[0m14:12:18.841285 [debug] [MainThread]: Executing "git --help"
+[0m14:12:18.912381 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m14:12:18.912913 [debug] [MainThread]: STDERR: "b''"
+[0m14:12:18.913312 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m14:12:18.913960 [info ] [MainThread]: Connection:
+[0m14:12:18.914550 [info ] [MainThread]:   method: service-account
+[0m14:12:18.915049 [info ] [MainThread]:   database: shopify-1-april.shopify_tax_exercise
+[0m14:12:18.915509 [info ] [MainThread]:   execution_project: shopify-1-april.shopify_tax_exercise
+[0m14:12:18.916033 [info ] [MainThread]:   schema: dbt_hhsu
+[0m14:12:18.916664 [info ] [MainThread]:   location: US
+[0m14:12:18.917278 [info ] [MainThread]:   priority: interactive
+[0m14:12:18.917739 [info ] [MainThread]:   maximum_bytes_billed: None
+[0m14:12:18.918401 [info ] [MainThread]:   impersonate_service_account: None
+[0m14:12:18.919242 [info ] [MainThread]:   job_retry_deadline_seconds: None
+[0m14:12:18.920437 [info ] [MainThread]:   job_retries: 1
+[0m14:12:18.921148 [info ] [MainThread]:   job_creation_timeout_seconds: None
+[0m14:12:18.921746 [info ] [MainThread]:   job_execution_timeout_seconds: 300
+[0m14:12:18.922313 [info ] [MainThread]:   timeout_seconds: 300
+[0m14:12:18.922690 [info ] [MainThread]:   client_id: None
+[0m14:12:18.923120 [info ] [MainThread]:   token_uri: None
+[0m14:12:18.923551 [info ] [MainThread]:   compute_region: None
+[0m14:12:18.923951 [info ] [MainThread]:   dataproc_cluster_name: None
+[0m14:12:18.924487 [info ] [MainThread]:   gcs_bucket: None
+[0m14:12:18.924998 [info ] [MainThread]:   dataproc_batch: None
+[0m14:12:18.925837 [info ] [MainThread]: Registered adapter: bigquery=1.11.1
+[0m14:12:19.475062 [debug] [MainThread]: Acquiring new bigquery connection 'debug'
+[0m14:12:19.475522 [debug] [MainThread]: On debug: select 1 as id
+[0m14:12:19.475914 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m14:12:20.573013 [error] [MainThread]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=shopify-1-april.shopify_tax_exercise&j=bq:US:e4c64baf-52aa-4f4c-8886-4154cb641a3c&page=queryresults
+[0m14:12:20.577745 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m14:12:20.579433 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m14:12:20.580518 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\luluh\OneDrive\桌面\prototype\shopify-tax-project\shopify-tax-engine\dbt_project.yml> not found
+
+[0m14:12:20.581709 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  Invalid project ID 'shopify-1-april.shopify_tax_exercise'. Project IDs must contain 6-63 lowercase letters, digits, or dashes. Some project IDs also include domain name separated by a colon. IDs must start with a letter and may not end with a dash.
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m14:12:20.583978 [debug] [MainThread]: Command `dbt debug` failed at 14:12:20.583724 after 10.08 seconds
+[0m14:12:20.584635 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m14:12:20.585844 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277511A03E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002775117DB50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027730FD2CF0>]}
+[0m14:12:20.586670 [debug] [MainThread]: Flushing usage events
+[0m14:12:21.449069 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:16:53.990463 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D75AEA5E80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D75790B390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D75D027C50>]}
+
+
+============================== 14:16:54.005911 | 70756221-8ce4-4152-bee0-060b7ed66b3b ==============================
+[0m14:16:54.005911 [info ] [MainThread]: Running with dbt=1.11.8
+[0m14:16:54.008282 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\luluh\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m14:16:54.068709 [info ] [MainThread]: dbt version: 1.11.8
+[0m14:16:54.069592 [info ] [MainThread]: python version: 3.13.2
+[0m14:16:54.070135 [info ] [MainThread]: python path: C:\Users\luluh\AppData\Local\Programs\Python\Python313\python.exe
+[0m14:16:54.070681 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m14:17:02.400215 [info ] [MainThread]: Using profiles dir at C:\Users\luluh\.dbt
+[0m14:17:02.401246 [info ] [MainThread]: Using profiles.yml file at C:\Users\luluh\.dbt\profiles.yml
+[0m14:17:02.401959 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\luluh\OneDrive\桌面\prototype\shopify-tax-project\shopify-tax-engine\dbt_project.yml
+[0m14:17:02.402644 [info ] [MainThread]: adapter type: bigquery
+[0m14:17:02.403139 [info ] [MainThread]: adapter version: 1.11.1
+[0m14:17:02.403749 [info ] [MainThread]: Configuration:
+[0m14:17:02.404266 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m14:17:02.404725 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m14:17:02.405185 [info ] [MainThread]: Required dependencies:
+[0m14:17:02.405756 [debug] [MainThread]: Executing "git --help"
+[0m14:17:02.481075 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m14:17:02.482174 [debug] [MainThread]: STDERR: "b''"
+[0m14:17:02.482638 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m14:17:02.483273 [info ] [MainThread]: Connection:
+[0m14:17:02.483864 [info ] [MainThread]:   method: service-account
+[0m14:17:02.484281 [info ] [MainThread]:   database: shopify-1-april
+[0m14:17:02.484799 [info ] [MainThread]:   execution_project: shopify-1-april
+[0m14:17:02.485373 [info ] [MainThread]:   schema: dbt_hhsu
+[0m14:17:02.485965 [info ] [MainThread]:   location: US
+[0m14:17:02.486535 [info ] [MainThread]:   priority: interactive
+[0m14:17:02.487027 [info ] [MainThread]:   maximum_bytes_billed: None
+[0m14:17:02.487590 [info ] [MainThread]:   impersonate_service_account: None
+[0m14:17:02.488399 [info ] [MainThread]:   job_retry_deadline_seconds: None
+[0m14:17:02.488980 [info ] [MainThread]:   job_retries: 1
+[0m14:17:02.489610 [info ] [MainThread]:   job_creation_timeout_seconds: None
+[0m14:17:02.490226 [info ] [MainThread]:   job_execution_timeout_seconds: 300
+[0m14:17:02.490755 [info ] [MainThread]:   timeout_seconds: 300
+[0m14:17:02.491345 [info ] [MainThread]:   client_id: None
+[0m14:17:02.491956 [info ] [MainThread]:   token_uri: None
+[0m14:17:02.492703 [info ] [MainThread]:   compute_region: None
+[0m14:17:02.493411 [info ] [MainThread]:   dataproc_cluster_name: None
+[0m14:17:02.494286 [info ] [MainThread]:   gcs_bucket: None
+[0m14:17:02.495003 [info ] [MainThread]:   dataproc_batch: None
+[0m14:17:02.495771 [info ] [MainThread]: Registered adapter: bigquery=1.11.1
+[0m14:17:03.028816 [debug] [MainThread]: Acquiring new bigquery connection 'debug'
+[0m14:17:03.029268 [debug] [MainThread]: On debug: select 1 as id
+[0m14:17:03.029619 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m14:17:04.645657 [debug] [MainThread]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=shopify-1-april&j=bq:US:bcdd7427-50a0-4434-8d98-23a24f1dcc28&page=queryresults
+[0m14:17:04.951055 [debug] [MainThread]: SQL status: OK in 0.304 seconds
+[0m14:17:08.636331 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m14:17:08.639415 [info ] [MainThread]: [31m1 check failed:[0m
+[0m14:17:08.640696 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\luluh\OneDrive\桌面\prototype\shopify-tax-project\shopify-tax-engine\dbt_project.yml> not found
+
+[0m14:17:08.643060 [debug] [MainThread]: Command `dbt debug` failed at 14:17:08.642697 after 15.06 seconds
+[0m14:17:08.644117 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m14:17:08.644656 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D77983C640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D77982DD90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D75A682CF0>]}
+[0m14:17:08.645293 [debug] [MainThread]: Flushing usage events
+[0m14:17:09.470833 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:20:21.485900 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000247A7A55E80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000247A439B390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000247A8C0BC50>]}
+
+
+============================== 14:20:21.501488 | 08bab534-ac8b-4132-ab28-f230824cf0ea ==============================
+[0m14:20:21.501488 [info ] [MainThread]: Running with dbt=1.11.8
+[0m14:20:21.502908 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\luluh\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m14:20:21.564964 [info ] [MainThread]: dbt version: 1.11.8
+[0m14:20:21.565852 [info ] [MainThread]: python version: 3.13.2
+[0m14:20:21.566281 [info ] [MainThread]: python path: C:\Users\luluh\AppData\Local\Programs\Python\Python313\python.exe
+[0m14:20:21.566665 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m14:20:29.206365 [info ] [MainThread]: Using profiles dir at C:\Users\luluh\.dbt
+[0m14:20:29.207146 [info ] [MainThread]: Using profiles.yml file at C:\Users\luluh\.dbt\profiles.yml
+[0m14:20:29.207877 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\luluh\OneDrive\桌面\prototype\shopify-tax-project\shopify-tax-engine\dbt_project.yml
+[0m14:20:29.208674 [info ] [MainThread]: adapter type: bigquery
+[0m14:20:29.209075 [info ] [MainThread]: adapter version: 1.11.1
+[0m14:20:29.209479 [info ] [MainThread]: Configuration:
+[0m14:20:29.210157 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m14:20:29.210581 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m14:20:29.211016 [info ] [MainThread]: Required dependencies:
+[0m14:20:29.211507 [debug] [MainThread]: Executing "git --help"
+[0m14:20:29.343393 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m14:20:29.343955 [debug] [MainThread]: STDERR: "b''"
+[0m14:20:29.344496 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m14:20:29.345088 [info ] [MainThread]: Connection:
+[0m14:20:29.345894 [info ] [MainThread]:   method: service-account
+[0m14:20:29.346564 [info ] [MainThread]:   database: shopify-1-april
+[0m14:20:29.347459 [info ] [MainThread]:   execution_project: shopify-1-april
+[0m14:20:29.348309 [info ] [MainThread]:   schema: dbt_hhsu
+[0m14:20:29.349101 [info ] [MainThread]:   location: US
+[0m14:20:29.349997 [info ] [MainThread]:   priority: interactive
+[0m14:20:29.350857 [info ] [MainThread]:   maximum_bytes_billed: None
+[0m14:20:29.351547 [info ] [MainThread]:   impersonate_service_account: None
+[0m14:20:29.352128 [info ] [MainThread]:   job_retry_deadline_seconds: None
+[0m14:20:29.352790 [info ] [MainThread]:   job_retries: 1
+[0m14:20:29.353427 [info ] [MainThread]:   job_creation_timeout_seconds: None
+[0m14:20:29.354511 [info ] [MainThread]:   job_execution_timeout_seconds: 300
+[0m14:20:29.356012 [info ] [MainThread]:   timeout_seconds: 300
+[0m14:20:29.357081 [info ] [MainThread]:   client_id: None
+[0m14:20:29.358448 [info ] [MainThread]:   token_uri: None
+[0m14:20:29.360293 [info ] [MainThread]:   compute_region: None
+[0m14:20:29.361702 [info ] [MainThread]:   dataproc_cluster_name: None
+[0m14:20:29.363011 [info ] [MainThread]:   gcs_bucket: None
+[0m14:20:29.363989 [info ] [MainThread]:   dataproc_batch: None
+[0m14:20:29.364990 [info ] [MainThread]: Registered adapter: bigquery=1.11.1
+[0m14:20:29.895378 [debug] [MainThread]: Acquiring new bigquery connection 'debug'
+[0m14:20:29.895814 [debug] [MainThread]: On debug: select 1 as id
+[0m14:20:29.896156 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m14:20:31.360241 [debug] [MainThread]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=shopify-1-april&j=bq:US:b481b1b5-62af-4d28-a3b7-751a580dd70e&page=queryresults
+[0m14:20:31.663235 [debug] [MainThread]: SQL status: OK in 0.302 seconds
+[0m14:20:32.847470 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m14:20:32.849046 [info ] [MainThread]: [31m1 check failed:[0m
+[0m14:20:32.850389 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\luluh\OneDrive\桌面\prototype\shopify-tax-project\shopify-tax-engine\dbt_project.yml> not found
+
+[0m14:20:32.852924 [debug] [MainThread]: Command `dbt debug` failed at 14:20:32.852513 after 11.92 seconds
+[0m14:20:32.853690 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m14:20:32.854405 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000247C73A0640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000247C7391D90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000247A6222CF0>]}
+[0m14:20:32.855226 [debug] [MainThread]: Flushing usage events
+[0m14:20:33.672092 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:35:10.784424 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016DE1895E80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016DDE20B390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016DE3A17C50>]}
+
+
+============================== 14:35:10.794873 | 9f721fae-d67d-47fe-aec7-fa016c36bc39 ==============================
+[0m14:35:10.794873 [info ] [MainThread]: Running with dbt=1.11.8
+[0m14:35:10.796252 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\luluh\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt init dbt_logic', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m14:35:10.858179 [info ] [MainThread]: A project called dbt_logic already exists here.
+[0m14:35:10.859749 [debug] [MainThread]: Command `dbt init` succeeded at 14:35:10.859585 after 0.38 seconds
+[0m14:35:10.860132 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016DE3A71350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016DE3B631D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016DE28E99D0>]}
+[0m14:35:10.860512 [debug] [MainThread]: Flushing usage events
+[0m14:35:11.732327 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:53:48.477843 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019A66C75E80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019A635CB390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019A67E27D90>]}
+
+
+============================== 14:53:48.501762 | 3e3882e5-bdd7-46a9-95d0-6970dd5a0f0d ==============================
+[0m14:53:48.501762 [info ] [MainThread]: Running with dbt=1.11.8
+[0m14:53:48.503646 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\luluh\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt run', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m14:53:48.504917 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\luluh\OneDrive\桌面\prototype\shopify-tax-project\shopify-tax-engine\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m14:53:48.507485 [debug] [MainThread]: Command `dbt run` failed at 14:53:48.507194 after 0.69 seconds
+[0m14:53:48.508597 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019A67EBA060>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019A67E5EE70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019A67ED56A0>]}
+[0m14:53:48.509776 [debug] [MainThread]: Flushing usage events
+[0m14:53:49.520039 [debug] [MainThread]: An error was encountered while trying to flush usage events

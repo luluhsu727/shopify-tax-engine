@@ -1,0 +1,5 @@
+transaction_id,expected_tax_rate,expected_tax_amount,audit_status
+TRX_101,0.00,0.00,VALID
+TRX_102,0.23,115.00,VALID
+TRX_103,0.20,20.00,VALID
+TRX_104,0.00,0.00,VALID

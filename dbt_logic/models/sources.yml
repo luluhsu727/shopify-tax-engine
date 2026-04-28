@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: shopify_tax_exercise
+    database: shopify-1-april  # Replace with your actual GCP Project ID
+    schema: shopify_tax_exercise           # The dataset where you uploaded the CSVs
+    tables:
+      - name: raw_billing
+      - name: raw_audit
